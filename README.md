@@ -24,30 +24,39 @@ I am a passionate Java Developer and Computer Science graduate interested in bui
 | Database | MySQL, SQL |
 | Tools | Eclipse, Git, GitHub, VS Code |
 
+
 ## 🚀 My Projects
 
-**1. FoodBridge – Food Donation System**
-- React, Spring Boot, MySQL
-- Food donation and redistribution platform.
+### 1. FoodBridge – Food Donation and Redistribution System
+- Developed a platform to connect food donors, NGOs, and volunteers.
+- Helps redistribute surplus food to people in need.
+- **Technologies:** React.js, Spring Boot, REST APIs, MySQL.
 
-**2. BookNest – Library Management System**
-- Java, JSP, Servlets, MySQL
-- Library book management and issue/return features.
+### 2. BookNest – Library Management System
+- Developed a library management system to manage books and student registrations.
+- Implemented login and registration functionality.
+- **Technologies:** Java, Servlets, JSP, JDBC, MySQL.
 
-**3. Student Management System**
-- React, Spring Boot, MySQL
-- Student CRUD operations.
-
-**4. Music Hub**
-- React, Python, Machine Learning
-- Music recommendation based on mood.
+### 3. Bank Account Management System
+- Developed a Java-based application to manage bank account operations.
+- Practiced Core Java and Object-Oriented Programming concepts.
+- **Technologies:** Core Java, OOPs.
 
 ---
 
 ## 📫 Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/hemalatha-allatipalli)
+- [LinkedIn](https://www.linkedin.com/in/hemalatha-allatipalli
 - [GitHub](https://github.com/Hemalatha2356)
+- ## 🚀 My Projects
+
+1. [Core Java Projects](https://github.com/Hemalatha2356/corejavaproject)
+
+2. [Spring Boot Projects](https://github.com/Hemalatha2356/SpringBootProjects)
+
+3. [Bank Account Management System](https://github.com/Hemalatha2356/SpringBootProj1)
+
+4. [POC Projects](https://github.com/Hemalatha2356/POC-projects)
 
 ---
 
