@@ -1,4 +1,4 @@
-![Hemalatha Banner](./banner.png)
+![Hemalatha Banner](./Neon%20Coding%20Journey%20Banner.png)
 # Hi 👋, I'm Hemalatha Allatipalli
 
 ### Java Developer | Computer Science Engineering Graduate
