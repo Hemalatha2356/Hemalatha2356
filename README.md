@@ -44,10 +44,11 @@ I am a passionate Java Developer and Computer Science graduate interested in bui
 
 ---
 
-## 📫 Connect With Me
+## 🔗 Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/hemalatha-allatipalli
-- [GitHub](https://github.com/Hemalatha2356)
+- 💼 [LinkedIn – Hemalatha Allatipalli](https://www.linkedin.com/in/hemalatha-allatipalli-7bb521291)
+- 💻 [GitHub – Hemalatha2356](https://github.com/Hemalatha2356)
+- 📧 Email: 22jr1a0503@gmail.com
 - ## 🚀 My Projects
 
 1. [Core Java Projects](https://github.com/Hemalatha2356/corejavaproject)
