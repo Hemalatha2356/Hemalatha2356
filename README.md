@@ -1,3 +1,4 @@
+![Hemalatha Banner](./banner.png)
 # Hi 👋, I'm Hemalatha Allatipalli
 
 ### Java Developer | Computer Science Engineering Graduate
