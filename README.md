@@ -15,11 +15,12 @@ I am a passionate Java Developer and Computer Science graduate interested in bui
 
 ## 🛠️ Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Programming | Java, Python, C |
-| Frontend | HTML, CSS, JavaScript, React |
-| Backend | Core Java, Spring Boot, REST APIs |
+| **Category** | **Technologies** |
+| ------------ | ---------------- |
+| Programming Languages | Java, Python, C |
+| Core Concepts | OOPs, Collections, Exception Handling |
+| Frontend | HTML, CSS, JavaScript, React.js |
+| Backend | Core Java, Spring Boot, REST APIs, JDBC, Servlets |
 | Database | MySQL, SQL |
 | Tools | Eclipse, Git, GitHub, VS Code |
 
