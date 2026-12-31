@@ -64,7 +64,7 @@ I am a passionate Java Developer and Computer Science graduate interested in bui
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hemalatha2356&show_icons=true&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hemalatha2356&show_icons=true&theme=radical&rank_icon=github)
 
 ## 💻 Top Languages
 
